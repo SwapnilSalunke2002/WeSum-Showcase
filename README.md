@@ -2,6 +2,9 @@
 
 **Group financial ledger, automated dues collection, and micro-lending platform.**
 
+[![Get it on Google Play](https://img.shields.io/badge/Download_WeSum-Google_Play-00C853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=xyz.swapnilsalunke.aiquant)  
+**Live App:** [Download WeSum on Google Play](https://play.google.com/store/apps/details?id=xyz.swapnilsalunke.aiquant)
+
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
@@ -72,11 +75,11 @@ flowchart TD
 
 | Group Chat & Initiative Bubble | Real-Time Contributor Ledger | Smart Checkout & Penalties |
 | :---: | :---: | :---: |
-| ![Chat Bubble](assets/screenshots/play_asset 4.png) | ![Ledger Sheet](assets/screenshots/play_asset 3.png) | ![Checkout](assets/screenshots/play_asset 5.png) |
+| ![Chat Bubble](assets/screenshots/chat_bubbles.png) | ![Ledger Sheet](assets/screenshots/grp_statement.png) | ![Checkout](assets/screenshots/pay_screen.png) |
 
 ---
 
 ## Contact
 
 Built by **Swapnil Salunke**.  
-If you would like to test the app, discuss the ledger architecture, or schedule a technical walkthrough of the private codebase, connect on [LinkedIn](YOUR_LINKEDIN_URL) or email `YOUR_EMAIL`.
+If you would like to test the app, discuss the ledger architecture, or schedule a technical walkthrough of the private codebase, connect on [LinkedIn](https://www.linkedin.com/in/swapnil-salunke-63729b1b8) or email `swapnilsalunke2003@gmail.com`.
