@@ -72,7 +72,7 @@ flowchart TD
 
 | Group Chat & Initiative Bubble | Real-Time Contributor Ledger | Smart Checkout & Penalties |
 | :---: | :---: | :---: |
-| ![Chat Bubble](assets/screenshots/chat_bubble.png) | ![Ledger Sheet](assets/screenshots/ledger_sheet.png) | ![Checkout](assets/screenshots/checkout.png) |
+| ![Chat Bubble](assets/screenshots/play_asset 4.png) | ![Ledger Sheet](assets/screenshots/play_asset 3.png) | ![Checkout](assets/screenshots/play_asset 5.png) |
 
 ---
 
