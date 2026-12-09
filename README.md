@@ -45,6 +45,7 @@ flowchart LR
     App -->|Online Pay| Cashfree
     FastAPI -->|Penalties, Dues & Settlement| DB
 ```
+*Note: High-level architectural representation for overview purposes; internal security layers, edge cases, and database internals are omitted.*
 
 ### Core Engineering Highlights
 
