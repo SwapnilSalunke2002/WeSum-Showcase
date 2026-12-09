@@ -2,8 +2,8 @@
 
 **Group financial ledger, automated dues collection, and micro-lending platform.**
 
-[![Get it on Google Play](https://img.shields.io/badge/Download_WeSum-Google_Play-00C853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=xyz.swapnilsalunke.aiquant)  
-**Live App:** [Download WeSum on Google Play](https://play.google.com/store/apps/details?id=xyz.swapnilsalunke.aiquant)
+[![Get it on Google Play](https://img.shields.io/badge/Download_WeSum-Google_Play-00C853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.swapnilsalunke.wesum)  
+**Live App:** [Download WeSum on Google Play](https://play.google.com/store/apps/details?id=com.swapnilsalunke.wesum)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -22,12 +22,28 @@ WeSum replaces messy spreadsheets, manual cash registers, and fragmented WhatsAp
 ## System Architecture
 
 ```mermaid
-flowchart TD
-    A[Flutter Mobile Client<br/>Riverpod + Realtime Streams] -->|Auth & RLS Queries| B[(Supabase PostgreSQL<br/>Immutable Ledger + ACID Triggers)]
-    A -->|Online Checkout| C[Cashfree Payment Gateway<br/>Vendor Split & Dynamic Fees]
-    C -->|Webhooks| D[Python FastAPI Backend<br/>Orchestration & Governance]
-    D -->|Midnight Cron Jobs<br/>Penalties, Dues, Interest| B
-    B -->|Real-time State Updates| A
+flowchart LR
+    subgraph Client ["Client Layer"]
+        App["Flutter App<br/>(Riverpod • Realtime)"]
+    end
+
+    subgraph Core ["Core Ledger & Data (Supabase)"]
+        Auth["Auth & RLS"]
+        DB[("PostgreSQL<br/>Double-Entry Ledger")]
+        Triggers["ACID Triggers<br/>(Balance Reconciliation)"]
+        Auth --> DB
+        DB --> Triggers
+    end
+
+    subgraph Services ["Payments & Governance"]
+        Cashfree["Cashfree Gateway<br/>(Checkout & Splits)"]
+        FastAPI["FastAPI Engine<br/>(Webhooks & Midnight Cron)"]
+        Cashfree -->|Webhooks| FastAPI
+    end
+
+    App <-->|Streams & Queries| Auth
+    App -->|Online Pay| Cashfree
+    FastAPI -->|Penalties, Dues & Settlement| DB
 ```
 
 ### Core Engineering Highlights
